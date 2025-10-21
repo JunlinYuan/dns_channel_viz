@@ -1,0 +1,16 @@
+# DNS Turbulent Channel Flow Visualization
+# Python dependencies
+
+# Core scientific computing
+numpy>=1.21.0
+matplotlib>=3.4.0
+
+# HDF5 file I/O
+h5py>=3.1.0
+
+# Image processing and animation
+Pillow>=8.0.0
+
+# Jupyter notebook environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
