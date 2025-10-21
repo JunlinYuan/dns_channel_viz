@@ -11,11 +11,11 @@ This project provides an accessible tool for processing and visualizing research
 - Generate contour plots of velocity fields (streamwise and wall-normal components)
 - Create GIF animations showing temporal evolution of turbulent structures
 - Identify coherent structures like velocity streaks and vortical motions
-
+<!-- 
 **Educational Context:**
 - Developed by undergraduate student Madeline Blomberg (Michigan State University)
 - Deployed in ME830 graduate-level fluid mechanics course (Fall 2024)
-- Demonstrates that research-quality computational tools can be made accessible through appropriate infrastructure
+- Demonstrates that research-quality computational tools can be made accessible through appropriate infrastructure -->
 
 ## Quick Start
 
@@ -97,7 +97,7 @@ This tool bridges theoretical fluid mechanics concepts with hands-on computation
 - See mean-fluctuation decomposition in action
 - Explore different cross-sections and flow features
 - Develop intuition about turbulent flow physics
-
+<!-- 
 ## Technical Details
 
 **Computational Requirements:**
@@ -109,15 +109,7 @@ This tool bridges theoretical fluid mechanics concepts with hands-on computation
 - `h5py`: HDF5 file I/O
 - `numpy`: Numerical array operations
 - `matplotlib`: Visualization and contour plots
-- `PIL`: Animation generation (GIF creation)
-
-## Sample Visualization
-
-![Turbulent Channel Flow](screenshot.png)
-
-**Upper panel:** Streamwise velocity (u/u_τ) showing elongated high/low-speed streaks characteristic of wall-bounded turbulence
-
-**Lower panel:** Wall-normal velocity (v/u_τ) showing alternating upward/downward motion (ejection/sweep events)
+- `PIL`: Animation generation (GIF creation) -->
 
 ## Future Extensions
 
