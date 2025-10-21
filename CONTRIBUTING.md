@@ -169,7 +169,7 @@ Contact maintainers before preparing large datasets.
 
 5. **Documentation updated**
    - README reflects new features
-   - Add to INSTRUCTOR_GUIDE if relevant for teaching
+   - Code comments explain complex logic
 
 ## Review Process
 
