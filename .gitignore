@@ -4,6 +4,7 @@
 # Note: Sample snapshots in Snap/ are included in repo
 # Full dataset available via Dropbox link in README
 turbulence_viz.zip
+full_data/
 
 # Python
 __pycache__/
