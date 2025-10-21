@@ -148,13 +148,6 @@ https://github.com/[YOUR_USERNAME]/dns_channel_viz
 
 MIT License - See [LICENSE](LICENSE) for details
 
-## Contact
-
-**Questions or feedback?**
-- Prof. Junlin Yuan: [email]
-- Department of Mechanical Engineering, Michigan State University
-- Turbulent Simulation and Modeling Lab
-
 ---
 
 **Keywords:** DNS, turbulence, channel flow, visualization, education, CFD, computational fluid dynamics, Jupyter notebook
