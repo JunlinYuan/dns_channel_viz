@@ -44,7 +44,7 @@ pip install -r requirements.txt
    - Simply launch Jupyter and run the notebook (see step 4 below)
 
 4. **Optional: Download Full Dataset**:
-   - **Full dataset Dropbox link**: https://www.dropbox.com/scl/fo/8zy143r8d72xw08bvpk5e/AF-2IX-dL7M7LuWmFhvegnc?rlkey=r4xfxgjg7ncc4rb57jgx5u1kg&st=auats1i6&dl=0
+   - **Full dataset Dropbox link**: https://www.dropbox.com/scl/fo/3ka6l5uun14aftz775377/AFe3RRezIX1lcLTeDheJiTE?rlkey=dq15zmog8isxlw3txiw64xftl&dl=0
    - Download all 87 HDF5 files (~3.8 GB total)
    - Replace the `Snap/` folder in the repository with the downloaded full dataset
    - The code will automatically process all available snapshots in the `Snap/` folder
@@ -146,11 +146,11 @@ https://github.com/[YOUR_USERNAME]/dns_channel_viz
 
 **Support:**
 - MSU Data Machine infrastructure (ICER)
-- Craig Gross (ICER) - Technical assistance
+<!-- - Craig Gross (ICER) - Technical assistance -->
 - ME830 graduate fluid mechanics course (Fall 2024)
 
-**Funding:**
-- NSF CC* Compute Grant: MSU Data Machine
+<!-- **Funding:**
+- NSF CC* Compute Grant: MSU Data Machine -->
 
 ## License
 

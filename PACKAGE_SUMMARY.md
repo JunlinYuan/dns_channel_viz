@@ -37,7 +37,7 @@ Complete open-source educational package for DNS turbulent channel flow visualiz
 
 | Item | Location | Size | Access |
 |------|----------|------|--------|
-| `Snap/` folder | Dropbox | 3.8 GB | https://www.dropbox.com/scl/fo/8zy143r8d72xw08bvpk5e/AF-2IX-dL7M7LuWmFhvegnc?rlkey=r4xfxgjg7ncc4rb57jgx5u1kg&st=auats1i6&dl=0 |
+| `Snap/` folder | Dropbox | 3.8 GB | https://www.dropbox.com/scl/fo/3ka6l5uun14aftz775377/AFe3RRezIX1lcLTeDheJiTE?rlkey=dq15zmog8isxlw3txiw64xftl&dl=0 |
 | 87 HDF5 files | In Snap/ folder | ~45 MB each | Public download via Dropbox |
 
 ## What's Next: Publishing to GitHub
@@ -90,7 +90,7 @@ git push -u origin main
 ## Dataset Access
 
 **Dropbox Link (Public):**
-https://www.dropbox.com/scl/fo/8zy143r8d72xw08bvpk5e/AF-2IX-dL7M7LuWmFhvegnc?rlkey=r4xfxgjg7ncc4rb57jgx5u1kg&st=auats1i6&dl=0
+https://www.dropbox.com/scl/fo/3ka6l5uun14aftz775377/AFe3RRezIX1lcLTeDheJiTE?rlkey=dq15zmog8isxlw3txiw64xftl&dl=0
 
 **Contents:**
 - 87 HDF5 files (`snapshot_0001.h5` through `snapshot_0087.h5`)
@@ -183,7 +183,7 @@ https://www.dropbox.com/scl/fo/8zy143r8d72xw08bvpk5e/AF-2IX-dL7M7LuWmFhvegnc?rlk
   year={2024},
   institution={Michigan State University},
   howpublished={\url{https://github.com/YOUR_USERNAME/dns-turbulence-viz}},
-  note={Dataset: \url{https://www.dropbox.com/scl/fo/8zy143r8d72xw08bvpk5e/...}}
+  note={Dataset: \url{https://www.dropbox.com/scl/fo/3ka6l5uun14aftz775377/...}}
 }
 ```
 
